@@ -1,0 +1,60 @@
+:root{
+    --primary-color:#6f437;
+    --secondary-color:#ECB176;
+    --dark-color:#2D2424;
+    --light-color:#FFF8E1;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: var(--dark-color);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+
+.logo{
+    font-size: 1.5rem; font-weight: bold;
+}
+.logo span {color: var(--secondary-color);}
+.nav-links{display: flex; list-style: none; gap: 20px; }
+.nav-links a{color: white;text-decoration: none; transition: 0.3s;}
+.nav-links a:hover{color: var(--secondary-color);}
+.hero{
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=2070') ;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.hero h1{font-size: 4rem; margin-bottom: 10px;}
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: var(--secondary-color);
+    color: var(--dark-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+@media(max-width:786px){
+    .nav-links {
+        display: none;
+    }
+    .hero h1 {font-size: 2.5rem;}
+}
